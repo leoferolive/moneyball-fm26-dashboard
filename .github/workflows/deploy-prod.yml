@@ -90,7 +90,7 @@ jobs:
         uses: tailscale/github-action@v4
         with:
           authkey: ${{ secrets.TAILSCALE_AUTHKEY }}
-          args: --accept-routes --reset
+          args: --reset
 
       - name: Configure kubectl
         env:
